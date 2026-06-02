@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="#FFFFFF"
+    tools:context=".SignupActivity">
+
+    <TextView
+        android:id="@+id/txtTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:text="회원가입"
+        android:textColor="@color/main_color"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- 아이디 -->
+    <TextView
+        android:id="@+id/txtId"
+        android:layout_width="70dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:gravity="end"
+        android:text="아이디"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/txtTitle" />
+
+    <EditText
+        android:id="@+id/edtId"
+        android:layout_width="0dp"
+        android:layout_height="52dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="8dp"
+        android:hint="아이디 입력"
+        android:backgroundTint="@color/main_color"
+        android:paddingStart="12dp"
+        app:layout_constraintStart_toEndOf="@id/txtId"
+        app:layout_constraintEnd_toStartOf="@id/btnCheckId"
+        app:layout_constraintTop_toTopOf="@id/txtId" />
+
+    <Button
+        android:id="@+id/btnCheckId"
+        android:layout_width="100dp"
+        android:layout_height="52dp"
+        android:backgroundTint="@color/main_color"
+        android:text="중복확인"
+        android:textColor="#FFFFFF"
+        android:textSize="12sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/edtId" />
+
+    <!-- 비밀번호 -->
+    <TextView
+        android:id="@+id/txtPw"
+        android:layout_width="70dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:gravity="end"
+        android:text="비밀번호"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/edtId" />
+
+    <EditText
+        android:id="@+id/edtPw"
+        android:layout_width="0dp"
+        android:layout_height="52dp"
+        android:layout_marginStart="12dp"
+        android:hint="비밀번호 입력"
+        android:inputType="textPassword"
+        android:backgroundTint="@color/main_color"
+        android:paddingStart="12dp"
+        app:layout_constraintStart_toEndOf="@id/txtPw"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/txtPw" />
+
+    <TextView
+        android:id="@+id/txtPwCheck"
+        android:layout_width="70dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:gravity="end"
+        android:text="비번확인"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/edtPw" />
+
+    <EditText
+        android:id="@+id/edtPwCheck"
+        android:layout_width="0dp"
+        android:layout_height="52dp"
+        android:layout_marginStart="12dp"
+        android:hint="비밀번호 재입력"
+        android:inputType="textPassword"
+        android:backgroundTint="@color/main_color"
+        android:paddingStart="12dp"
+        app:layout_constraintStart_toEndOf="@id/txtPwCheck"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/txtPwCheck" />
+
+    <!-- 전화번호 -->
+    <TextView
+        android:id="@+id/txtPhone"
+        android:layout_width="70dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:gravity="end"
+        android:text="전화번호"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/edtPwCheck" />
+
+    <EditText
+        android:id="@+id/edtPhone"
+        android:layout_width="0dp"
+        android:layout_height="52dp"
+        android:layout_marginStart="12dp"
+        android:hint="-없이 입력"
+        android:inputType="phone"
+        android:backgroundTint="@color/main_color"
+        android:paddingStart="12dp"
+        app:layout_constraintStart_toEndOf="@id/txtPhone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/txtPhone" />
+
+    <!-- 보호자 -->
+    <TextView
+        android:id="@+id/txtGuardian"
+        android:layout_width="70dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:gravity="end"
+        android:text="보호자"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/edtPhone" />
+
+    <EditText
+        android:id="@+id/edtGuardian"
+        android:layout_width="0dp"
+        android:layout_height="52dp"
+        android:layout_marginStart="12dp"
+        android:hint="보호자 번호를 -없이 입력"
+        android:inputType="phone"
+        android:backgroundTint="@color/main_color"
+        android:paddingStart="12dp"
+        app:layout_constraintStart_toEndOf="@id/txtGuardian"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/txtGuardian" />
+
+    <!-- 이름 -->
+    <TextView
+        android:id="@+id/txtName"
+        android:layout_width="70dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:gravity="end"
+        android:text="이름"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/edtGuardian" />
+
+    <EditText
+        android:id="@+id/edtName"
+        android:layout_width="0dp"
+        android:layout_height="52dp"
+        android:layout_marginStart="12dp"
+        android:hint="이름 입력"
+        android:backgroundTint="@color/main_color"
+        android:paddingStart="12dp"
+        app:layout_constraintStart_toEndOf="@id/txtName"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/txtName" />
+
+    <Button
+        android:id="@+id/btnSignup"
+        android:layout_width="250dp"
+        android:layout_height="58dp"
+        android:layout_marginTop="40dp"
+        android:text="회원가입"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="@color/main_color"
+        app:layout_constraintTop_toBottomOf="@id/edtName"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

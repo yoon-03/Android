@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_vertical"
+        android:padding="24dp">
+
+        <!-- 제목 -->
+        <TextView
+            android:id="@+id/txtHomeTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="12dp"
+            android:text="NightWay"
+            android:textColor="@color/main_color"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="40dp"
+            android:text="안전 귀가 서비스"
+            android:textColor="#777777"
+            android:textSize="16sp" />
+
+        <!-- 긴급전화 -->
+        <Button
+            android:id="@+id/btnCall"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:layout_marginBottom="18dp"
+            android:backgroundTint="#EF4444"
+            android:text="긴급전화"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <!-- 위치 문자 전송 -->
+        <Button
+            android:id="@+id/btnMessage"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:layout_marginBottom="18dp"
+            android:backgroundTint="@color/main_color"
+            android:text="현재 위치 문자 전송"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <!-- 보호자 연락 -->
+        <Button
+            android:id="@+id/btnGuardian"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:layout_marginBottom="18dp"
+            android:backgroundTint="#14B8A6"
+            android:text="보호자 연락"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <!-- 사이렌 -->
+        <Button
+            android:id="@+id/btnSiren"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:layout_marginBottom="18dp"
+            android:backgroundTint="#F59E0B"
+            android:text="사이렌 실행"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</ScrollView>
